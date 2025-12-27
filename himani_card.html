@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advocate Himani Mudgal - Digital Visiting Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a4d73 0%, #2d5a8c 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card-container {
+            width: 100%;
+            max-width: 600px;
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d4f7c 50%, #1a3a5f 100%);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .emblem {
+            text-align: center;
+            margin-bottom: 20px;
+            opacity: 0.15;
+            font-size: 80px;
+            line-height: 1;
+        }
+
+        .card-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+        }
+
+        .name {
+            font-size: 32px;
+            font-weight: bold;
+            color: #ffd700;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            letter-spacing: 1px;
+        }
+
+        .designation {
+            font-size: 14px;
+            color: #e0e0e0;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .court {
+            font-size: 13px;
+            color: #b0b0b0;
+            margin-bottom: 6px;
+        }
+
+        .enrollment {
+            font-size: 12px;
+            color: #a0a0a0;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #ffd700;
+        }
+
+        .practice-section {
+            background: rgba(255, 215, 0, 0.1);
+            border: 2px solid #ffd700;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .practice-title {
+            font-size: 13px;
+            color: #ffd700;
+            font-weight: bold;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .practice-list {
+            font-size: 13px;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        .address-section {
+            margin: 25px 0;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+
+        .address-label {
+            font-size: 12px;
+            color: #ffd700;
+            font-weight: bold;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .address {
+            font-size: 13px;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            flex: 1;
+            min-width: 150px;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-call {
+            background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+            color: #1e3a5f;
+        }
+
+        .btn-call:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25d366 0%, #20ba5a 100%);
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+        }
+
+        .icon {
+            font-size: 18px;
+        }
+
+        .footer {
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid #ffd700;
+            font-size: 11px;
+            color: #a0a0a0;
+        }
+
+        @media (max-width: 480px) {
+            .card-container {
+                padding: 25px;
+            }
+
+            .name {
+                font-size: 24px;
+            }
+
+            .contact-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        <div class="emblem">🇮🇳</div>
+        
+        <div class="card-content">
+            <div class="name">HIMANI MUDGAL</div>
+            <div class="designation">Advocate, B.A., LL.B, LL.M</div>
+            <div class="court">Delhi High Court</div>
+            <div class="enrollment">Enroll. No. D/5789/2018</div>
+
+            <div class="practice-section">
+                <div class="practice-title">Practice Areas</div>
+                <div class="practice-list">
+                    Civil, Criminal & Matrimonial Matters<br>
+                    All types of cases
+                </div>
+            </div>
+
+            <div class="address-section">
+                <div class="address-label">📍 Chamber Address</div>
+                <div class="address">
+                    Chamber F-301<br>
+                    Karkardooma Court<br>
+                    Delhi - 110032
+                </div>
+            </div>
+
+            <div class="contact-buttons">
+                <a href="tel:+919354417151" class="btn btn-call">
+                    <span class="icon">☎️</span> CALL NOW
+                </a>
+                <a href="https://wa.me/919354417151" target="_blank" class="btn btn-whatsapp">
+                    <span class="icon">💬</span> WHATSAPP
+                </a>
+            </div>
+
+            <div class="footer">
+                Professional Legal Services | Delhi High Court
+            </div>
+        </div>
+    </div>
+</body>
+</html>
